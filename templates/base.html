@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduPro — O'quv Markaz</title>
+  {% include 'components/_styles.html' %}
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+  {% include 'components/_navbar.html' %}
+
+  {% block style %}
+
+
+  {% endblock style %}
+
+
+{% block hero %}
+<!-- ── HERO ── -->
+  {% include 'components/_hero.html' %}
+{% endblock hero %}
+
+{% block yonalish %}
+
+<!-- ── YO'NALISHLAR ── -->
+  {% include 'components/_yonalish.html' %}
+{% endblock yonalish %}
+
+<div class="divider"></div>
+
+{%  block main %}
+
+{%  endblock main %}
+
+<!-- ── FOOTER ── -->
+  {% include 'components/_footer.html' %}
+
+</body>
+</html>

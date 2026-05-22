@@ -1,0 +1,505 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block style %}
+<link rel="stylesheet" href="{% static 'css/style_detail.css' %}">
+{% endblock style %}
+
+
+{% block hero %}
+{% endblock hero %}
+
+{% block yonalish %}
+{% endblock yonalish %}
+
+{% block main %}
+
+<!-- ── COURSE HERO ── -->
+<section class="course-hero">
+    <div class="hero-inner">
+        <div>
+            <div class="course-cat-badge">
+                <i class="fa-solid fa-code" style="font-size:11px;"></i>
+                Dasturlash · Bestseller
+            </div>
+            <h1>Python dasturlash:<br>Noldan professionallikka</h1>
+            <p class="subtitle">Python asoslaridan boshlab, web scraping, API ishlab chiqish va ma'lumotlar tahlilgacha
+                bo'lgan to'liq amaliy kurs.</p>
+
+            <div class="hero-meta-row">
+                <div class="hm-item">
+                    <i class="fa-regular fa-clock"></i>
+                    <strong>48 soat</strong> video
+                </div>
+                <div class="hm-item">
+                    <i class="fa-solid fa-layer-group"></i>
+                    <strong>12</strong> modul
+                </div>
+                <div class="hm-item">
+                    <i class="fa-solid fa-users"></i>
+                    <strong>1,243</strong> o'quvchi
+                </div>
+                <div class="hm-item">
+                    <i class="fa-solid fa-certificate"></i>
+                    Sertifikat bilan
+                </div>
+                <div class="hm-item">
+                    <i class="fa-solid fa-language"></i>
+                    O'zbek tili
+                </div>
+            </div>
+
+            <div class="hero-rating">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <span class="rating-score">4.8</span>
+                <span class="rating-count">234 ta reyting</span>
+            </div>
+
+            <div class="hero-instructor">
+                <div class="inst-ava-lg">AK</div>
+                <div class="inst-info">
+                    <div class="inst-name">Aziz Karimov</div>
+                    <div class="inst-role">Senior Python Developer · 8 yil tajriba</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Enroll card -->
+        <div class="enroll-card">
+            <div class="enroll-thumb">
+                <i class="fa-brands fa-python"></i>
+                <div class="enroll-play">
+                    <div class="play-circle">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="enroll-body">
+                <div class="enroll-price">
+                    890,000 <sub>so'm</sub>
+                    <span class="enroll-discount">−30%</span>
+                </div>
+                <div class="enroll-old">1,270,000 so'm</div>
+
+                <a href="#" class="enroll-btn">
+                    <i class="fa-solid fa-bolt"></i>
+                    Hoziroq yozilish
+                </a>
+                <button class="enroll-btn-outline">
+                    <i class="fa-regular fa-bookmark"></i>
+                    Keyinroq saqlash
+                </button>
+
+                <div class="enroll-includes">
+                    <div class="ei-item"><i class="fa-solid fa-infinity"></i> Umrbod kirish huquqi</div>
+                    <div class="ei-item"><i class="fa-solid fa-mobile-screen"></i> Mobil va kompyuterda</div>
+                    <div class="ei-item"><i class="fa-solid fa-video"></i> 48 soat HD video</div>
+                    <div class="ei-item"><i class="fa-solid fa-file-code"></i> 60+ amaliy loyiha</div>
+                    <div class="ei-item"><i class="fa-solid fa-certificate"></i> Bitirish sertifikati</div>
+                    <div class="ei-item"><i class="fa-solid fa-headset"></i> 24/7 qo'llab-quvvatlash</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── MAIN CONTENT ── -->
+<div class="content-wrap">
+    <div class="content-left">
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <button class="tab-btn active" onclick="switchTab(this,'about')">Kurs haqida</button>
+            <button class="tab-btn" onclick="switchTab(this,'curriculum')">O'quv dasturi</button>
+            <button class="tab-btn" onclick="switchTab(this,'instructor')">Ustoz</button>
+            <button class="tab-btn" onclick="switchTab(this,'reviews')">Sharhlar</button>
+            <button class="tab-btn" onclick="switchTab(this,'students')">O'quvchilar</button>
+        </div>
+
+        <!-- ABOUT TAB -->
+        <div id="tab-about">
+            <div class="card-block">
+                <div class="block-title">Nimalarni o'rganasiz?</div>
+                <div class="learn-grid">
+                    <div class="learn-item"><i class="fa-solid fa-circle-check"></i> Python sintaksisi va asosiy
+                        tushunchalar
+                    </div>
+                    <div class="learn-item"><i class="fa-solid fa-circle-check"></i> OOP (Ob'ektga yo'naltirilgan
+                        dasturlash)
+                    </div>
+                    <div class="learn-item"><i class="fa-solid fa-circle-check"></i> Fayl tizimi va ma'lumotlar bilan
+                        ishlash
+                    </div>
+                    <div class="learn-item"><i class="fa-solid fa-circle-check"></i> Web scraping — BeautifulSoup,
+                        Selenium
+                    </div>
+                    <div class="learn-item"><i class="fa-solid fa-circle-check"></i> REST API ishlab chiqish —
+                        Flask/FastAPI
+                    </div>
+                    <div class="learn-item"><i class="fa-solid fa-circle-check"></i> Ma'lumotlar bazasi — SQLite,
+                        PostgreSQL
+                    </div>
+                    <div class="learn-item"><i class="fa-solid fa-circle-check"></i> Pandas bilan ma'lumotlar tahlili
+                    </div>
+                    <div class="learn-item"><i class="fa-solid fa-circle-check"></i> Git va GitHub bilan ishlash</div>
+                    <div class="learn-item"><i class="fa-solid fa-circle-check"></i> Deploy qilish — Heroku, Railway
+                    </div>
+                    <div class="learn-item"><i class="fa-solid fa-circle-check"></i> Unit testing va debugging</div>
+                </div>
+            </div>
+
+            <div class="card-block">
+                <div class="block-title">Talablar</div>
+                <ul class="req-list">
+                    <li><i class="fa-solid fa-circle" style="font-size:5px;margin-top:6px;"></i> Kompyuter yoki noutbuk
+                        (Windows / Mac / Linux)
+                    </li>
+                    <li><i class="fa-solid fa-circle" style="font-size:5px;margin-top:6px;"></i> Dasturlash bo'yicha
+                        oldindan bilim talab qilinmaydi — noldan boshlaymiz
+                    </li>
+                    <li><i class="fa-solid fa-circle" style="font-size:5px;margin-top:6px;"></i> Internet ulanish (video
+                        darslar uchun)
+                    </li>
+                    <li><i class="fa-solid fa-circle" style="font-size:5px;margin-top:6px;"></i> Ishlash va o'rganishga
+                        ishtiyoq
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card-block">
+                <div class="block-title">Kurs tavsifi</div>
+                <p style="font-size:14px;color:var(--text-secondary);line-height:1.7;margin-bottom:1rem;">
+                    Ushbu kurs Python dasturlash tilini noldan boshlab o'rganmoqchi bo'lgan har bir kishi uchun
+                    mo'ljallangan. Kurs davomida siz oddiy boshlang'ich misollardan tortib, real dunyoda ishlaydigan
+                    professional ilovalar yaratishgacha bo'lgan yo'lni bosib o'tasiz.
+                </p>
+                <p style="font-size:14px;color:var(--text-secondary);line-height:1.7;margin-bottom:1rem;">
+                    Har bir dars mavzu bo'yicha amaliy topshiriqlar va loyihalar bilan birga keladi. Kursni tugatgandan
+                    so'ng, GitHub portfolioingizda 5 dan ortiq real loyiha bo'ladi va ishga joylashishga tayyor
+                    bo'lasiz.
+                </p>
+                <p style="font-size:14px;color:var(--text-secondary);line-height:1.7;">
+                    Ustozimiz Aziz Karimov 8 yillik Python tajribasiga ega bo'lib, Google va Microsoft sertifikatlariga
+                    ega Senior Developer. U o'z tajribasini oddiy va tushunarli tarzda o'rgatishga ixtisoslashgan.
+                </p>
+            </div>
+        </div>
+
+        <!-- CURRICULUM TAB -->
+        <div id="tab-curriculum" style="display:none;">
+            <div class="curriculum">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.2rem;">
+                    <div style="font-size:13px;color:var(--text-muted);">12 modul · 96 dars · 48 soat</div>
+                    <button onclick="toggleAll()"
+                            style="background:none;border:none;font-size:13px;color:var(--teal-400);cursor:pointer;font-family:'DM Sans',sans-serif;">
+                        Barchasini ko'rish
+                    </button>
+                </div>
+
+                <div class="module-item open" onclick="toggleModule(this)">
+                    <div class="module-header">
+                        <div class="module-title-wrap">
+                            <div class="module-num">01</div>
+                            <div>
+                                <div class="module-name">Python bilan tanishish</div>
+                                <div class="module-meta">8 dars · 3.5 soat</div>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-down module-arrow"></i>
+                    </div>
+                    <div class="module-lessons">
+                        <div class="lesson-row"><i class="fa-solid fa-play-circle"></i><span class="lesson-name">Python nima va nima uchun kerak?</span><span
+                                class="lesson-free">Bepul</span><span class="lesson-dur">12 min</span></div>
+                        <div class="lesson-row"><i class="fa-solid fa-play-circle"></i><span class="lesson-name">Python o'rnatish va muhit sozlash</span><span
+                                class="lesson-free">Bepul</span><span class="lesson-dur">18 min</span></div>
+                        <div class="lesson-row"><i class="fa-solid fa-play-circle"></i><span class="lesson-name">IDE tanlash: VS Code va PyCharm</span><span
+                                class="lesson-dur">15 min</span></div>
+                        <div class="lesson-row"><i class="fa-solid fa-play-circle"></i><span class="lesson-name">Birinchi dasturimiz: "Salom Dunyo!"</span><span
+                                class="lesson-dur">22 min</span></div>
+                        <div class="lesson-row"><i class="fa-solid fa-file-alt"></i><span class="lesson-name">Amaliy topshiriq #1</span><span
+                                class="lesson-dur">—</span></div>
+                    </div>
+                </div>
+
+                <div class="module-item" onclick="toggleModule(this)">
+                    <div class="module-header">
+                        <div class="module-title-wrap">
+                            <div class="module-num">02</div>
+                            <div>
+                                <div class="module-name">O'zgaruvchilar va ma'lumot turlari</div>
+                                <div class="module-meta">7 dars · 3 soat</div>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-down module-arrow"></i>
+                    </div>
+                    <div class="module-lessons" style="display:none;">
+                        <div class="lesson-row"><i class="fa-solid fa-play-circle"></i><span class="lesson-name">O'zgaruvchilar va nomlash qoidalari</span><span
+                                class="lesson-dur">20 min</span></div>
+                        <div class="lesson-row"><i class="fa-solid fa-play-circle"></i><span class="lesson-name">int, float, str, bool turlari</span><span
+                                class="lesson-dur">25 min</span></div>
+                        <div class="lesson-row"><i class="fa-solid fa-play-circle"></i><span class="lesson-name">Type conversion va casting</span><span
+                                class="lesson-dur">18 min</span></div>
+                    </div>
+                </div>
+
+                <div class="module-item" onclick="toggleModule(this)">
+                    <div class="module-header">
+                        <div class="module-title-wrap">
+                            <div class="module-num">03</div>
+                            <div>
+                                <div class="module-name">Shartli operatorlar va tsikllar</div>
+                                <div class="module-meta">9 dars · 4 soat</div>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-down module-arrow"></i>
+                    </div>
+                    <div class="module-lessons" style="display:none;">
+                        <div class="lesson-row"><i class="fa-solid fa-play-circle"></i><span class="lesson-name">if / elif / else operatorlari</span><span
+                                class="lesson-dur">22 min</span></div>
+                        <div class="lesson-row"><i class="fa-solid fa-play-circle"></i><span class="lesson-name">for tsikli va range()</span><span
+                                class="lesson-dur">28 min</span></div>
+                        <div class="lesson-row"><i class="fa-solid fa-play-circle"></i><span class="lesson-name">while tsikli va break/continue</span><span
+                                class="lesson-dur">20 min</span></div>
+                    </div>
+                </div>
+
+                <div class="module-item" onclick="toggleModule(this)">
+                    <div class="module-header">
+                        <div class="module-title-wrap">
+                            <div class="module-num">04</div>
+                            <div>
+                                <div class="module-name">Funksiyalar va modullar</div>
+                                <div class="module-meta">8 dars · 3.5 soat</div>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-down module-arrow"></i>
+                    </div>
+                    <div class="module-lessons" style="display:none;"></div>
+                </div>
+
+                <div class="module-item" onclick="toggleModule(this)">
+                    <div class="module-header">
+                        <div class="module-title-wrap">
+                            <div class="module-num">05</div>
+                            <div>
+                                <div class="module-name">OOP — Sinflar va ob'ektlar</div>
+                                <div class="module-meta">10 dars · 5 soat</div>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-down module-arrow"></i>
+                    </div>
+                    <div class="module-lessons" style="display:none;"></div>
+                </div>
+
+                <div style="text-align:center;padding:1rem 0;">
+                    <button style="background:var(--teal-50);color:var(--teal-600);border:1px solid var(--teal-100);border-radius:10px;padding:10px 24px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;cursor:pointer;transition:all 0.2s;"
+                            onmouseover="this.style.background='var(--teal-100)'"
+                            onmouseout="this.style.background='var(--teal-50)'">
+                        + 7 ta modulni ko'rish
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- INSTRUCTOR TAB -->
+        <div id="tab-instructor" style="display:none;">
+            <div class="instructor-card">
+                <div class="instructor-top">
+                    <div class="inst-ava-xl">AK</div>
+                    <div>
+                        <div class="inst-detail-name">Aziz Karimov</div>
+                        <div class="inst-detail-role">Senior Python Developer · Tech Lead @ Uzcard</div>
+                    </div>
+                </div>
+                <div class="inst-stats">
+                    <div class="inst-stat">
+                        <span class="inst-stat-num">4.9</span>
+                        <span class="inst-stat-lbl">O'rtacha reyting</span>
+                    </div>
+                    <div class="inst-stat">
+                        <span class="inst-stat-num">2.8k</span>
+                        <span class="inst-stat-lbl">O'quvchilar</span>
+                    </div>
+                    <div class="inst-stat">
+                        <span class="inst-stat-num">6</span>
+                        <span class="inst-stat-lbl">Kurslar</span>
+                    </div>
+                </div>
+                <p class="inst-bio">
+                    Aziz Karimov Python dasturlash sohasida 8 yillik tajribaga ega mutaxassis. Hozirda Uzcardning
+                    texnologiya bo'limida Senior Developer sifatida ishlaydi. U Google Cloud Professional va AWS
+                    Certified Developer sertifikatlariga ega. EduPro platformasida Python, FastAPI va ma'lumotlar
+                    tahlili bo'yicha 6 ta kurs o'tadi. Uning dasturiy ta'minotlar millionlab foydalanuvchilar tomonidan
+                    ishlatiladi.
+                </p>
+            </div>
+        </div>
+
+        <!-- REVIEWS TAB -->
+        <div id="tab-reviews" style="display:none;">
+            <div class="reviews-header">
+                <div>
+                    <div class="big-rating">4.8</div>
+                    <div class="stars" style="justify-content:center;margin-top:4px;font-size:14px;">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                </div>
+                <div class="rating-breakdown">
+                    <div class="rb-row"><span style="width:14px;text-align:right;color:var(--text-muted);">5</span><i
+                            class="fa-solid fa-star" style="font-size:10px;color:var(--amber-400);"></i>
+                        <div class="rb-bar">
+                            <div class="rb-fill" style="width:78%;"></div>
+                        </div>
+                        <span class="rb-pct">78%</span></div>
+                    <div class="rb-row"><span style="width:14px;text-align:right;color:var(--text-muted);">4</span><i
+                            class="fa-solid fa-star" style="font-size:10px;color:var(--amber-400);"></i>
+                        <div class="rb-bar">
+                            <div class="rb-fill" style="width:15%;"></div>
+                        </div>
+                        <span class="rb-pct">15%</span></div>
+                    <div class="rb-row"><span style="width:14px;text-align:right;color:var(--text-muted);">3</span><i
+                            class="fa-solid fa-star" style="font-size:10px;color:var(--amber-400);"></i>
+                        <div class="rb-bar">
+                            <div class="rb-fill" style="width:5%;"></div>
+                        </div>
+                        <span class="rb-pct">5%</span></div>
+                    <div class="rb-row"><span style="width:14px;text-align:right;color:var(--text-muted);">2</span><i
+                            class="fa-solid fa-star" style="font-size:10px;color:var(--amber-400);"></i>
+                        <div class="rb-bar">
+                            <div class="rb-fill" style="width:1%;"></div>
+                        </div>
+                        <span class="rb-pct">1%</span></div>
+                    <div class="rb-row"><span style="width:14px;text-align:right;color:var(--text-muted);">1</span><i
+                            class="fa-solid fa-star" style="font-size:10px;color:var(--amber-400);"></i>
+                        <div class="rb-bar">
+                            <div class="rb-fill" style="width:1%;"></div>
+                        </div>
+                        <span class="rb-pct">1%</span></div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-top">
+                    <div class="rev-ava" style="background:var(--teal-50);color:var(--teal-600);">DS</div>
+                    <div>
+                        <div class="rev-name">Dilshod Sobirov</div>
+                        <div class="rev-date">2 hafta oldin</div>
+                    </div>
+                </div>
+                <div class="rev-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="rev-text">Juda ajoyib kurs! Aziz ustoz har bir mavzuni juda tushunarli qilib tushuntiradi. Men
+                    3 oyda Python o'rganib, hozir freelance ish qilayapman. Kursni 100% tavsiya qilaman.</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-top">
+                    <div class="rev-ava" style="background:var(--purple-50);color:var(--purple-600);">SM</div>
+                    <div>
+                        <div class="rev-name">Shahlo Mirzayeva</div>
+                        <div class="rev-date">1 oy oldin</div>
+                    </div>
+                </div>
+                <div class="rev-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star-half-stroke"></i></div>
+                <p class="rev-text">Kurs materiallari juda boy va amaliy. Web scraping qismini ayniqsa yaxshi ko'rdim —
+                    real loyihalar bilan ishlash juda foydali bo'ldi.</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-top">
+                    <div class="rev-ava" style="background:var(--amber-50);color:var(--amber-600);">RO</div>
+                    <div>
+                        <div class="rev-name">Rustam Ortiqov</div>
+                        <div class="rev-date">6 hafta oldin</div>
+                    </div>
+                </div>
+                <div class="rev-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                </div>
+                <p class="rev-text">Yaxshi kurs, lekin ba'zi mavzular tezroq o'tilgan. Umuman olganda, pul va vaqtga
+                    arziydi. FastAPI qismini batafsil qilishsa yanada zo'r bo'lar edi.</p>
+            </div>
+        </div>
+
+
+        <!-- STUDENTS TAB -->
+    <div id="tab-students" style="d-flex">
+    <div class="card-block">
+
+        <div class="block-title" >
+            Kursga yozilgan o'quvchilar
+        </div>
+
+        <div class="students-grid">
+
+            {% for student in course.students.all %}
+
+            <div class="student-card">
+
+                {% if student.photo %}
+                    <img class="student-avatar"
+                         src="{{ student.photo.url }}"
+                         alt="{{ student.full_name }}">
+                {% endif %}
+
+                <div>
+                    <div class="student-name">
+                        {{ student.full_name }}
+                    </div>
+
+                    <div class="student-year">
+                        {{ student.birth_year }}-yil
+                    </div>
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+    </div>
+</div>
+        <!-- Right column spacer (enroll card is in hero, sticky) -->
+        <div class="sidebar-spacer"></div>
+    </div>
+
+
+    <script>
+        function switchTab(btn, id) {
+          document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          ['about','curriculum','instructor','reviews','students'].forEach(t => {
+            const el = document.getElementById('tab-' + t);
+            if (el) el.style.display = t === id ? 'block' : 'none';
+          });
+        }
+        function toggleModule(item) {
+          const isOpen = item.classList.contains('open');
+          const lessons = item.querySelector('.module-lessons');
+          if (isOpen) {
+            item.classList.remove('open');
+            lessons.style.display = 'none';
+          } else {
+            item.classList.add('open');
+            lessons.style.display = 'flex';
+          }
+        }
+        function toggleAll() {
+          document.querySelectorAll('.module-item').forEach(item => {
+            item.classList.add('open');
+            const lessons = item.querySelector('.module-lessons');
+            if (lessons) lessons.style.display = 'flex';
+          });
+        }
+    </script>
+
+    {% endblock main %}

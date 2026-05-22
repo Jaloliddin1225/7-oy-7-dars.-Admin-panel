@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+
+{% block main %}
+<section class="section" id="kurslar">
+    <div class="section-header">
+        <div>
+            <div class="section-label">Eng mashhur</div>
+            <h2 class="section-title">Kurslar</h2>
+        </div>
+        <a href="#" class="see-all">Barchasini ko'rish <i class="fa-solid fa-arrow-right"
+                                                          style="font-size:11px;"></i></a>
+    </div>
+
+    <div class="courses-grid">
+
+        <!-- Course 1 -->
+        {% for course in courses %}
+        <a href="{%  url 'detail' course.id %}" class="course-card">
+            <div class="course-thumb ct-1">
+                <span class="course-badge">{{course.name}}</span>
+                <i class="fa-brands fa-python"></i>
+            </div>
+            <div class="course-body">
+                <div class="course-tags">
+                    <span class="tag tag-teal">Dasturlash</span>
+                    <span class="tag tag-amber">Boshlang'ich</span>
+                </div>
+                <div class="course-instructor">
+                    <div class="inst-avatar" style="background:var(--teal-50);color:var(--teal-600);">AK</div>
+                    <span class="inst-name"><strong>Aziz Karimov</strong> · Senior Developer</span>
+                </div>
+                <h3 class="course-title">{{course.name}}</h3>
+                <p class="course-desc">{{course.description}}</p>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <span>4.8 (234)</span>
+                </div>
+                <div class="course-meta">
+                    <div class="course-info">
+                        <div class="meta-item"><i class="fa-regular fa-clock"></i> 48 soat</div>
+                        <div class="meta-item"><i class="fa-solid fa-users"></i> 1.2k</div>
+                    </div>
+                    <span class="course-price">890,000</span>
+                </div>
+            </div>
+        </a>
+      <a href="{% url 'create_like' course.id %}">
+        <i class="fa-{% if course.like %}solid{% else %}regular{% endif %} fa-bookmark"></i>
+      </a>
+        {% endfor %}
+    </div>
+</section>
+{% endblock main %}
